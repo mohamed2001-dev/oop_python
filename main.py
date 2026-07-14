@@ -1,1 +1,2 @@
-print("hallo from python")
+x = "mohamed"
+print(f"hallo {x} ")
